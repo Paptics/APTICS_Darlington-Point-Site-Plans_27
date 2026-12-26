@@ -1,0 +1,463 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Darlington Point Solar Farm - Site plan</title><style>
+@font-face{font-family:'Noto Sans';font-weight:400;src:url(font-01.woff2) format('woff2')}@font-face{font-family:'Noto Sans';font-weight:500;src:url(font-02.woff2) format('woff2')}@font-face{font-family:'Noto Sans';font-weight:700;src:url(font-03.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font:400 16px/1.6 'Noto Sans',system-ui,sans-serif;background:#F5F7F2;color:#273026}
+.w{max-width:960px;margin:0 auto;padding:0 24px}
+a{color:#3E8DB8;font-weight:700;text-decoration:underline}
+nav{position:sticky;top:0;z-index:5;background:#F5F7F2;border-bottom:1px solid #CFD8CA}
+nav .w{display:flex;gap:24px;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+nav img{width:104px;flex:none}
+nav a{color:#2F4A2B;text-decoration:none;font-size:14px;font-weight:500}
+header{background:#2F4A2B;color:#F5F7F2;padding:48px 0}
+header img{width:180px;display:block;margin-bottom:48px}
+h1{font-size:56px;line-height:1.1;letter-spacing:-.01em;font-weight:700;max-width:16ch}
+header p{max-width:60ch;margin-top:16px}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;border-top:1px solid #4A6B42;padding-top:24px}
+.meta b{display:block;font-size:20px;line-height:1.3}.meta span{font-size:14px;color:#CFD8CA}
+section{padding:64px 0;border-bottom:1px solid #CFD8CA}
+.lab{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4A6B42;margin-bottom:8px}
+h2{font-size:28px;line-height:1.2;color:#2F4A2B;margin-bottom:16px}
+h3{font-size:20px;color:#2F4A2B;margin:32px 0 12px}
+p,li{max-width:72ch} p+p{margin-top:12px} ul,ol{padding-left:20px} li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid #CFD8CA}
+th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#4A6B42;border-bottom:2px solid #4A6B42}
+td:first-child{font-weight:700;color:#2F4A2B;width:26%}
+figure{margin:24px 0 0} figure img,figure svg{display:block;width:100%;height:auto;border-radius:8px}
+figcaption{font-size:14px;color:#4A6B42;margin-top:8px;max-width:80ch}
+.map{position:relative} .map svg{position:absolute;inset:0}
+.card{background:#E8EDE3;border:1px solid #CFD8CA;border-radius:8px;padding:24px;margin-top:24px}
+.card h3{margin-top:0}
+.alert{border-left:6px solid #2F4A2B}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cols .card b.n{display:block;font-size:36px;line-height:1.15;color:#2F4A2B}
+.tbc{background:#FFE680;color:#273026;border-radius:4px;padding:1px 8px;font-size:12px;font-weight:700;white-space:nowrap}
+.brow{display:grid;grid-template-columns:220px 1fr 110px;gap:12px;align-items:center;margin:10px 0;font-size:14px}
+.track{background:#F5F7F2;height:18px;border-radius:3px} .track i{display:block;height:100%;border-radius:3px}
+.price{font-size:36px;font-weight:700;color:#2F4A2B;line-height:1.15}
+footer{background:#2F4A2B;color:#F5F7F2;padding:48px 0;font-size:14px} footer img{width:180px;margin-bottom:24px} footer p{color:#F5F7F2}
+footer a{color:#F5F7F2}
+@media(max-width:760px){h1{font-size:36px;line-height:1.15}.meta{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}section{padding:48px 0}
+table,tbody,tr,td{display:block;width:100%}thead{display:none}tr{border-bottom:1px solid #4A6B42;padding:12px 0}td,td:first-child{border:0;padding:4px 0;width:100%}td[data-l]::before{content:attr(data-l)": ";font-weight:700;color:#4A6B42}
+.brow{grid-template-columns:1fr auto}.brow .track{grid-column:1/-1;grid-row:2}}
+@media print{nav{display:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}figure,.card,tr{break-inside:avoid}}
+:root{--paper:#F5F7F2;--pine:#2F4A2B;--forest:#4A6B42;--sensor:#3E8DB8;--ink:#273026;--t1:#E8EDE3;--t2:#CFD8CA;--t3:#B9C6B4;--f:'Noto Sans',system-ui,sans-serif}
+/* console */
+.cons{background:#fff;border:1px solid var(--t3);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px #27302614}
+.cons .hd{display:flex;align-items:center;gap:16px;background:var(--ink);color:var(--paper);padding:10px 16px;font-size:13px}
+.cons .hd img{height:16px;filter:brightness(0) invert(1)}
+.cons .hd .sp{flex:1}
+.badge{font:700 11px/1 var(--f);letter-spacing:.08em;padding:5px 8px;border-radius:4px;background:var(--sensor);color:#fff}
+.cons .tabs{display:flex;gap:2px;background:var(--t1);padding:6px 8px 0}
+.cons .tabs button{font:700 13px var(--f);border:0;background:transparent;color:var(--forest);padding:9px 14px;border-radius:8px 8px 0 0;cursor:pointer}
+.cons .tabs button.on{background:#fff;color:var(--pine)}
+.cons .pane{display:none}.cons .pane.on{display:block}
+.ops{display:grid;grid-template-columns:1fr 270px}
+#map{width:100%;aspect-ratio:2/1;height:auto!important;display:block;background:#C9D0C4}
+.tel{border-left:1px solid var(--t2);padding:14px 16px;font-size:13px}
+.tel .r{display:flex;justify-content:space-between;padding:4px 0;border-top:1px solid var(--t1)}
+.tel .r span:last-child{font-weight:700;color:var(--pine);font-variant-numeric:tabular-nums}
+.tel h4{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--forest);margin:14px 0 4px}
+.tel h4:first-child{margin-top:0}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px 14px;border-top:1px solid var(--t2);font-size:12px}
+.chip{font:700 12px var(--f);border:1px solid var(--t3);background:#fff;color:var(--pine);padding:6px 10px;border-radius:999px;cursor:pointer}
+.chip.on{background:var(--pine);color:#fff;border-color:var(--pine)}
+.ctl select{font:12px var(--f);padding:5px;border-radius:6px;border:1px solid var(--t3)}
+.ctl input[type=range]{flex:1;min-width:160px;accent-color:var(--forest)}
+.st{font-weight:700;font-size:11px;padding:3px 7px;border-radius:4px;background:var(--t1)}
+.st.go{background:#dff0e0;color:var(--forest)}
+.ftab{max-height:560px;overflow:auto}
+.ftab table{border:0;border-radius:0;font-size:13px}
+.ftab tr{cursor:pointer}.ftab tbody tr:hover{background:var(--t1)}
+.sev{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.det{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;padding:22px}
+.det img{border-radius:10px}
+.fine{font-size:12px;color:var(--forest);padding:10px 16px;border-top:1px solid var(--t2)}
+/* team */
+.team{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;font-size:12px;line-height:1.35}
+.team>div{text-align:center}.team img{display:block;margin:0 auto 12px;border-radius:50%;width:96px;height:96px;object-fit:cover}
+.team b{display:block;font-size:13px}
+footer{padding:40px 0 60px;font-size:13px;color:var(--forest);border-top:1px solid var(--t2)}
+ol.src{font-size:12px;color:var(--forest);padding-left:18px;margin-top:14px;max-width:none}
+ol.src li{margin-top:4px}
+.lg{position:absolute;left:12px;bottom:44px;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11px;font-weight:700;color:var(--ink);background:#ffffffe6;padding:6px 10px;border-radius:8px;max-width:calc(100% - 70px)}
+.lg i{display:inline-block;width:12px;height:8px;margin-right:5px;vertical-align:middle}.lg i.o{width:9px;height:9px;border-radius:50%}
+.blk{display:grid;grid-template-columns:repeat(15,1fr);gap:4px;padding:10px 14px;border-top:1px solid var(--t2);font-size:10px}
+.blk div{text-align:center}.blk div.on b{color:var(--sensor)}
+.blk i{display:block;height:6px;background:var(--t2);border-radius:3px;overflow:hidden;margin-top:3px}.blk u{display:block;height:6px;background:var(--forest)}
+.lg{bottom:12px}.blk{grid-template-columns:repeat(13,1fr)}.blk div.on b{color:var(--sensor)}.cr{position:absolute;right:10px;bottom:6px;font-size:11px;font-weight:700;color:#fff;text-shadow:0 0 3px #000}.gen .badge2{display:inline-block;font:700 10px/1 var(--f);letter-spacing:.08em;padding:4px 8px;border-radius:4px;background:#B5432F;color:#fff;margin-left:8px;vertical-align:middle}
+
+.cons{margin-top:24px}.ops{min-height:0}.lg{bottom:8px;max-width:calc(100% - 170px)}.cons .hd{flex-wrap:wrap}.ops>div{min-width:0}
+.cr{position:absolute;right:8px;bottom:6px;color:#273026;text-shadow:none;font-size:10px;background:#ffffffe6;padding:2px 6px;border-radius:4px}
+.ftab table{margin:0;font-size:13px}.ftab th,.ftab td{display:table-cell!important;width:auto!important;padding:8px 10px!important;border-bottom:1px solid var(--t2)!important}.ftab thead{display:table-header-group!important}.ftab tbody{display:table-row-group!important}.ftab tr{display:table-row!important;padding:0!important}
+.frames{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.frames p{font-size:14px}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:32px;font-size:14px;line-height:1.4;text-align:center}.team img{display:block;margin:0 auto 12px;border-radius:50%;width:96px;height:96px;object-fit:cover}.team b{display:block}
+@media(max-width:900px){.ops{grid-template-columns:1fr}.tel{border-left:0;border-top:1px solid var(--t2)}}
+@media(max-width:760px){.frames,.team{grid-template-columns:repeat(2,1fr)}.blk{grid-template-columns:repeat(7,1fr)!important}.lg{position:static;max-width:none;border-radius:0}.ops>div:first-child{flex-direction:column}.ftab{overflow:auto}}
+@media print{.ctl,.cons .tabs{display:none}}
+
+/* spacing and sizing */
+.w{max-width:880px}
+main p,main li,figcaption,header p{max-width:none}
+header{padding:40px 0} header img{margin-bottom:28px} h1{font-size:44px;max-width:none} .meta{margin-top:28px;padding-top:20px} .meta b{font-size:18px}
+section{padding:48px 0} h2{margin-bottom:12px} h3{margin:28px 0 8px;font-size:19px;line-height:1.35}
+table{margin-top:8px} th,td{padding:10px 16px 10px 0} td:first-child{width:28%}
+figure{margin-top:16px}
+.cols{gap:12px;margin:16px 0} .cols .card{margin:0;padding:20px;display:flex;flex-direction:column;gap:8px}
+.cols .card h3{margin:0;font-size:17px;min-height:2.7em} .cols .card p{margin:0;font-size:15px}
+.cols .card .price{font-size:32px!important;line-height:40px;min-height:40px} .cols .card .price .tbc{vertical-align:middle}
+.team{display:flex;flex-wrap:nowrap;gap:8px;margin-top:16px;font-size:12px} .team>div{flex:1 1 0;min-width:0} .team img{width:80px;height:80px;max-width:100%} .team b{font-size:12px}
+footer{padding:36px 0} footer img{margin-bottom:16px}
+@media(max-width:760px){
+.w{padding:0 20px} header{padding:28px 0} header img{width:150px;margin-bottom:20px} h1{font-size:32px} .meta{margin-top:20px;gap:14px} .meta b{font-size:16px}
+section{padding:36px 0} h2{font-size:24px}
+nav img{display:none} nav .w{gap:0;justify-content:space-between;height:48px;padding:0 10px} nav a{font-size:11.5px} html{scroll-padding-top:52px}
+tr{padding:8px 0} td,td:first-child{padding:2px 0;width:100%} td:first-child+td:last-child::before{content:none}
+.cols .card h3,.cols .card .price{min-height:0}
+.team{overflow-x:auto;padding-bottom:8px} .team>div{flex:0 0 108px}
+.map circle{r:44px} .map text{font-size:52px;transform:translateY(7px)}
+}
+/* base proposal look */
+nav{background:#2F4A2B;border:0;top:0} nav .w{height:52px} nav a{color:#F5F7F2} nav img{filter:brightness(0) invert(1)}
+nav .w{gap:18px} .valid{margin-left:auto;font-size:13px;color:#CFD8CA} .valid b{color:#fff}
+header.hero{background:#F5F7F2;color:#273026;padding:40px 0 44px} .hero h1{color:#2F4A2B}
+.tags,.btns{display:flex;flex-wrap:wrap;gap:8px} .tags{margin-bottom:18px} .btns{margin-top:22px}
+.tag{display:inline-block;align-self:flex-start;font:700 11px/1 'Noto Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:7px 11px;border-radius:999px;background:#E8EDE3;color:#2F4A2B}
+.tag.s{background:#3E8DB8;color:#fff}
+.pill{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:#2F4A2B;padding:10px 20px;border-radius:999px;box-shadow:inset 0 0 0 2px #2F4A2B} .pill.on{background:#2F4A2B;color:#F5F7F2}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px} .stats>div{background:#fff;border:1px solid #CFD8CA;border-radius:14px;padding:18px 20px}
+.stats b{display:block;font-size:28px;line-height:1.15;color:#2F4A2B} .stats span{font-size:14px}
+.who{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px;font-size:14px;line-height:1.45} .who small{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4A6B42;margin-bottom:4px}
+#now,#unit,#price{background:#fff} #work,#veg,#next{background:#F5F7F2}
+table{background:#fff;border:1px solid #CFD8CA;border-radius:14px;border-collapse:separate;border-spacing:0;overflow:hidden}
+th,td,td:first-child{padding:11px 16px;border-bottom:1px solid #E8EDE3} th{background:#E8EDE3;color:#2F4A2B;border-bottom:0} tbody tr:last-child td{border-bottom:0}
+.card,.cols .card{background:#fff;border-radius:14px} .cols .card .tag{margin-bottom:4px} .cols .card.res{background:#EAF3F8;border:2px solid #3E8DB8}
+.tbc{background:#FAEEDA;color:#633806;border-radius:999px;padding:2px 9px;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.sub{font-size:15px;color:#4A6B42}
+.oc{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px} .oc>div{background:#F5F7F2;border:1px solid #CFD8CA;border-radius:14px;padding:18px}
+.oc i{display:inline-flex;width:28px;height:28px;border-radius:50%;background:#2F4A2B;color:#F5F7F2;align-items:center;justify-content:center;font:700 13px/1 'Noto Sans',sans-serif;margin-bottom:12px}
+.oc h4{font-size:15px;line-height:1.3;color:#2F4A2B;margin-bottom:6px} .oc p{font-size:14px;line-height:1.5}
+@media(max-width:760px){.valid{display:none} nav .w{height:48px;gap:0} nav a{font-size:10.8px} header.hero{padding:28px 0 32px} .stats{grid-template-columns:1fr;gap:10px} .who,.oc{grid-template-columns:1fr 1fr}
+table{border:0;background:transparent;border-radius:0} tbody,tr,td{background:transparent} tr{display:block;background:#fff;border:1px solid #CFD8CA;border-radius:14px;margin-bottom:8px;padding:10px 14px} td,td:first-child{border:0;padding:2px 0}}
+@media(max-width:900px){.valid{display:none}}
+@media(min-width:761px){.plain{background:transparent;border:0;border-radius:0;border-collapse:collapse}
+.plain th,.plain td,.plain td:first-child{background:transparent;padding:10px 16px 10px 0;border-bottom:1px solid #CFD8CA} .plain th{color:#4A6B42;border-bottom:2px solid #4A6B42} .plain tbody tr:last-child td{border-bottom:1px solid #CFD8CA}}
+@media(max-width:760px){.plain tr{background:transparent;border:0;border-bottom:1px solid #4A6B42;border-radius:0;padding:8px 0;margin:0}}
+.cols div.card{cursor:pointer;position:relative;transition:box-shadow .15s} .cols div.card:hover{box-shadow:0 6px 18px #27302622}
+.cols input{position:absolute;opacity:0;width:1px;height:1px} .cols div.card:has(input:focus-visible){outline:3px solid #3E8DB8;outline-offset:2px}
+.cols div.card:has(input:checked){border:2px solid #2F4A2B;box-shadow:0 0 0 2px #2F4A2B;background:#E8EDE3}
+.cols div.card:has(input:checked) .tag:not(.s){background:#fff}
+.pick{margin-top:auto;align-self:stretch;text-align:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:9px;border-radius:999px;color:#2F4A2B;box-shadow:inset 0 0 0 2px #2F4A2B}
+.pick::after{content:"Select"} input:checked~.pick{background:#2F4A2B;color:#F5F7F2} input:checked~.pick::after{content:"\2713  Selected"}
+.cols .pick{margin-top:auto}
+main p.chosen{margin:0 0 16px;padding:12px 16px;border-radius:14px;background:#E8EDE3;font-weight:700;color:#2F4A2B}
+.cta{margin-top:32px;background:#2F4A2B;color:#F5F7F2;border-radius:14px;padding:28px} .cta h3{color:#F5F7F2;margin:0 0 12px} .cta a{color:#F5F7F2} .cta p{margin:0 0 12px}
+main .cta p.chosen{background:#F5F7F2;font-size:18px}
+.dl{font:700 13px/1 'Noto Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;border:0;border-radius:999px;padding:13px 24px;background:#fff;color:#2F4A2B;cursor:pointer;margin-top:4px}
+@media print{.dl,.pick,.ctl,.cta a[href="#price"]{display:none!important} .rv{opacity:1!important;transform:none!important} .cols{grid-template-columns:repeat(3,1fr)} .team{overflow:visible} .team>div{flex:1 1 0} .cta,.cons,.cols,table{break-inside:avoid} h2,h3,.lab,.sub{break-after:avoid}}
+@media print{.btns{display:none}}
+.cols .card p.ex{font-size:12px;color:#4A6B42;margin-top:-6px} .cols .card p.ft{margin-top:auto;border-top:1px solid #CFD8CA;padding-top:10px;font-size:14px}
+@media(min-width:721px){#cmp td:first-child{width:19%} #cmp td:not(:first-child),#cmp th:not(:first-child){width:27%}}
+@media(max-width:720px){#cmp td,#cmp td:first-child{width:100%}} #cmp td,#cmp th{font-size:14px} #cmp th{font-size:12px}
+@media(min-width:721px){#cmp.sel0 tr>:nth-child(2),#cmp.sel1 tr>:nth-child(4){background:#EEF2EA;box-shadow:inset 2px 0 #2F4A2B,inset -2px 0 #2F4A2B}}
+.cols div.card.rec{border:2px solid #2F4A2B} main p.fp{font-size:13px;line-height:1.6;color:#4A6B42;margin-top:12px}
+.cols.two{grid-template-columns:1fr 1fr;margin-bottom:12px} @media(max-width:760px){.cols.two{grid-template-columns:1fr}}
+div.card.addon{display:block;position:relative;cursor:pointer;margin:0 0 16px;padding:20px;background:#EAF3F8;border:2px solid #3E8DB8}
+.addon input{position:absolute;opacity:0;width:1px;height:1px} .addon .ar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-top:8px}
+.addon h3{margin:0;font-size:17px} .addon .price{font-size:28px;font-weight:700;color:#2F4A2B} main .addon p{max-width:none;margin:8px 0 0;font-size:15px}
+.addon p.ft{border-top:1px solid #CFD8CA;padding-top:10px} .addon .pick{display:block;margin-top:12px;text-align:center;border:2px solid #2F4A2B;border-radius:99px;padding:6px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#2F4A2B}
+.addon .pick::after{content:"Add to full site"} .addon:has(input:checked) .pick{background:#2F4A2B;color:#fff} .addon:has(input:checked) .pick::after{content:"Added"}
+.addon:has(input:checked){border-color:#2F4A2B;box-shadow:0 0 0 2px #2F4A2B} .addon:has(input:focus-visible){outline:3px solid #3E8DB8;outline-offset:2px}
+@media(min-width:721px){#cmp.add tr>:nth-child(3){background:#EEF2EA;box-shadow:inset 2px 0 #2F4A2B,inset -2px 0 #2F4A2B}}
+ul.terms{font-size:14px;margin-top:8px} main ul.terms li{max-width:none}
+button.pill{font-family:inherit;line-height:inherit;background:transparent;cursor:pointer;appearance:none;border:2px solid #2F4A2B;box-shadow:none}
+details.more{margin:14px 0} details.more summary{cursor:pointer;font-weight:700;color:#2F4A2B;padding:8px 0}
+.yrtl{border:1px solid #CFD8CA;border-radius:14px;overflow:hidden;background:#fff;margin:8px 0;-webkit-print-color-adjust:exact;print-color-adjust:exact;break-inside:avoid}
+.yrtl .ylr{display:grid;grid-template-columns:210px 1fr;border-top:1px solid #E8EDE3} .yrtl .ylr:first-child{border-top:0;background:#E8EDE3}
+.yrtl .yll{padding:8px 14px;font-size:14px;line-height:1.35;color:#273026} .yrtl .yll small{display:block;font-size:12px;color:#4A6B42} .yrtl .head .yll{font-weight:700;color:#2F4A2B}
+.yrtl .months{display:grid;grid-template-columns:31fr 28fr 31fr 30fr 31fr 30fr 31fr 31fr 30fr 31fr 30fr 31fr;align-items:center} .yrtl .months b{font-size:11px;text-align:center;color:#2F4A2B;text-transform:uppercase}
+.yrtl .track{position:relative;min-height:46px;background:repeating-linear-gradient(90deg,transparent 0 calc(8.333% - 1px),#E8EDE3 calc(8.333% - 1px) 8.333%)}
+.yrtl .bar{position:absolute;top:13px;height:20px;border-radius:6px;background:#2F4A2B} .yrtl .bar.you{background:#B9C6B4} .yrtl .bar.opt{background:#3E8DB8} .yrtl .bar.fade{background:linear-gradient(90deg,#B9C6B4,rgba(185,198,180,0))}
+.yrtl .mark{position:absolute;top:7px;height:32px;width:3px;background:#273026} .yrtl-note{font-size:13px;color:#4A6B42}
+@media(max-width:720px){.yrtl .ylr{grid-template-columns:1fr} .yrtl .head .yll{display:none} .yrtl .months{padding:8px 0} .yrtl .months b{font-size:9px} .yrtl .track{min-height:30px} .yrtl .bar{top:5px} .yrtl .mark{top:2px;height:26px}}
+.yrtl .yr-c{display:block;min-width:0} .yrtl .yr-c .track{display:block;min-height:34px} .yrtl .yr-c .bar{top:8px;height:18px} .yrtl .yr-c .mark{top:4px;height:26px} .yrtl .desc{display:block;padding:2px 14px 10px;font-size:14px;line-height:1.45;color:#273026} .yrtl .yr-c .desc:first-child{padding-top:8px}
+@media(max-width:720px){.yrtl .yll{padding-bottom:2px}}
+h3.step{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:30px 0 12px} h3.step b{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#2F4A2B;color:#F5F7F2;font-size:15px} h3.step small{font-size:13px;font-weight:400;color:#4A6B42}
+#term.sel0:not(.add) tbody tr:nth-child(1),#term.sel0.add tbody tr:nth-child(2),#term.sel1 tbody tr:nth-child(3){background:#E8EDE3}
+ol.steps{list-style:none;margin:10px 0 0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ol.steps li{display:grid;grid-template-columns:150px 1fr;margin:0;break-inside:avoid}
+ol.steps .when{padding:0 20px 22px 0;text-align:right;font-size:14px;font-weight:700;color:#4A6B42;line-height:1.5}
+ol.steps .t{position:relative;border-left:2px solid #CFD8CA;padding:0 0 22px 24px;line-height:1.5} ol.steps li:last-child .t{border-left-color:transparent;padding-bottom:4px}
+ol.steps .t::before{content:"";position:absolute;left:-8px;top:4px;width:14px;height:14px;border-radius:50%;background:#2F4A2B}
+ol.steps li.later .t::before{background:#fff;border:2px solid #2F4A2B;width:10px;height:10px}
+ol.steps b{display:block;font-size:16px;color:#2F4A2B} ol.steps em{font-style:normal;font-weight:400;font-size:13px;color:#4A6B42;margin-left:6px} ol.steps small{display:block;font-size:14px;color:#273026}
+@media(max-width:600px){ol.steps li{grid-template-columns:1fr;padding-left:26px} ol.steps .when{text-align:left;padding:0} ol.steps .t{border-left:0;padding:0 0 18px} ol.steps .t::before{left:-24px;top:-17px}}
+.card .pick::before{content:"";position:absolute;inset:0;border-radius:14px;cursor:pointer}
+</style></head><body>
+<nav><div class="w"><img src="image-01.png" alt="Aptics"><a href="#now">Overview</a><a href="#work">What you get</a><a href="#unit">Site plan</a><a href="#price">Investment</a><a href="#veg">Vegetation</a><a href="#next">Next steps</a><span class="valid">Valid to <b>20 Jan 2027</b></span></div></nav>
+<header class="hero"><div class="w">
+<div class="tags"><span class="tag">Site plan · 25 December 2026</span><span class="tag">Draft for discussion</span><span class="tag">Commercial in confidence</span></div>
+<h1>Darlington Point: site plan</h1>
+<p>Find the faults under your panels, reduce fire risk and send your team straight to the repairs.</p>
+<div class="btns"><a class="pill on" href="#work">What you get</a><a class="pill" href="#price">Investment</a><a class="pill" href="#hero-console">See it working</a></div>
+<div class="stats"><div><b>333 MWp DC</b><span>275 MW AC</span></div><div><b>807 ha</b><span>approximate site area</span></div><div><b>820,000+</b><span>PV modules</span></div></div>
+<div class="who"><div><small>Prepared for</small>Andreas Meyer (Edify) and Kate McClure (Octopus)</div><div><small>Site</small>Darlington Point Solar Farm, NSW</div><div><small>Prepared by</small>Phillip Wagstaff, Head of Commercial</div><div><small>Contact</small>phillip@aptics.energy</div></div>
+</div></header>
+
+<main>
+<section id="now"><div class="w"><div class="lab">01</div><h2>Overview</h2>
+<p>Thank you for hosting us at Darlington Point on 15 December. Thermal inspection from beneath the panels would complement your current checks, giving early sight of connector and cable faults that can affect output and fire risk.</p>
+<p>We propose a one-off full site baseline inspection, with the option to keep units on site afterwards. It works alongside your current O&amp;M program: we find and rank the faults, and your O&amp;M team repairs them. Vegetation management can follow at a later stage.</p>
+<h3>Priority outcomes for Darlington Point</h3>
+<table><thead><tr><th scope="col">Outcome</th><th scope="col">How the Aptics inspection helps</th></tr></thead><tbody>
+<tr><td>1. Reduce fire risk</td><td data-l="How">Images connectors, terminations and fuses from underneath to find hot spots early, so your team can fix the highest-risk faults first.</td></tr>
+<tr><td>2. Recover lost output</td><td data-l="How">Gives each fault an image and its block, row and string, so repairs can be planned quickly and lost generation restored sooner.</td></tr>
+<tr><td>3. Hold evidence</td><td data-l="How">Creates a dated thermal and visual record of the under-panel wiring, to support warranty and insurance claims and to compare later passes against.</td></tr>
+<tr><td>4. Save inspection time</td><td data-l="How">Reduces the walking needed to check under-panel wiring, leaving your technicians more time for repairs and mechanical checks.</td></tr></tbody></table></div></section>
+
+<section id="work"><div class="w"><div class="lab">02</div><h2>What you would receive</h2>
+<p>A ranked list of faults across the array, each with an image and a location, so your team knows what to fix and where. Thermal and visual cameras work in the same run, looking up at connectors, terminations and string looms, with a visual check for damaged modules. Scan days are set around export caps and planned maintenance, with the array under load. You receive a written report within 14 days.</p>
+<h3>What you see</h3>
+<p>Findings are ranked and tied to a block and row in the Aptics Console. The replay shows four units making one inspection pass, each from its own dock (positions in section 03).</p>
+<div class="cons" id="hero-console" style="margin-top:32px">
+    <div class="hd"><img src="image-01.png" alt="Aptics"><span>Console · <b>Darlington Point Solar Farm</b></span><span class="sp"></span><span id="c-clock">0% scanned</span><button type="button" class="badge" id="c-badge" title="Restart the replay" style="border:0;cursor:pointer;font-family:inherit">REPLAY ↻</button></div>
+    <div class="tabs"><button type="button" class="on" data-t="ops">Operations</button><button type="button" data-t="find">Findings <span id="c-nf"></span></button></div>
+    <div class="pane on" id="p-ops">
+      <div class="ops"><div style="position:relative;background:#C9D0C4;display:flex;align-items:center"><canvas id="map"></canvas>
+        <div class="cr">Imagery: Google Maps</div><div class="lg"><span><i style="background:#4A6B42"></i>Scanned</span><span><i style="background:#E8EDE3"></i>To scan</span><span><i class="o" style="background:#3E8DB8"></i>Agent</span><span><i style="background:#273026"></i>Dock</span><span><i class="o" style="background:#B5432F"></i>Critical</span><span><i class="o" style="background:#D9962B"></i>Major</span><span><i class="o" style="background:#7CC4E8"></i>Watch</span></div></div>
+        <div class="tel">
+          <h4>This pass</h4>
+          <div class="r"><span>Pass</span><span>Inspection</span></div>
+          <div class="r"><span>Agents (illustrative)</span><span id="t-rv">4</span></div>
+          <div class="r"><span>Scanned</span><span id="t-cov">0%</span></div>
+          <div class="r"><span>Now in block</span><span id="t-blk">—</span></div>
+          <div class="r"><span>Findings</span><span id="t-f">0</span></div>
+          <h4>Agents</h4>
+          <div id="t-rov"></div>
+        </div>
+      </div>
+      <div class="blk" id="blk"></div>
+      <div class="ctl">
+        <select id="c-pass"><option>Full-site inspection pass</option></select>
+        <button type="button" class="chip on" data-r="1">1x</button><button type="button" class="chip" data-r="3">3x</button><button type="button" class="chip" data-r="8">8x</button>
+        <button type="button" class="chip" id="c-play">Pause</button>
+        <input type="range" id="c-scrub" min="0" max="1000" value="0" aria-label="Pass progress">
+      </div>
+    </div>
+    <div class="pane" id="p-find"><div class="ftab"><table><thead><tr><th scope="col">ID</th><th scope="col">ΔT (K)</th><th scope="col">Suspected cause</th><th scope="col">Block</th><th scope="col">Row</th><th scope="col">Action</th></tr></thead><tbody id="f-body"><tr><td colspan="6">No findings yet on this pass.</td></tr></tbody></table></div></div>
+    <div class="fine">Illustrative replay drawn on an aerial image of Darlington Point. Rows, blocks, base positions and agents are traced from the image, not from as-built drawings. Findings are randomly generated. Nothing shown is a real Darlington Point finding.</div>
+  </div>
+  <p style="margin-top:16px"><a href="https://www.loom.com/share/4a507e1e23ad40ddba2cea0fb5671a9b" target="_blank" rel="noopener">Watch the Console walkthrough (Loom)</a></p><h3>What the agents capture, in order</h3>
+  <div class="grid g4 frames" style="margin-top:16px">
+    <div><img src="image-02.jpg" alt="Visual frame: MC4 connectors detected under the panel" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px"><p class="sec" style="margin-top:6px">Visual: MC4s detected under the module</p></div>
+    <div><img src="image-03.jpg" alt="Visual frame: MC4 connector on the string loom" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px"><p class="sec" style="margin-top:6px">Visual: MC4 on the string loom</p></div>
+    <div><img src="image-04.jpg" alt="Thermal frame: connectors flagged" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px"><p class="sec" style="margin-top:6px">Thermal: connectors flagged</p></div>
+    <div><img src="image-05.jpg" alt="Thermal frame: terminations running hot" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px"><p class="sec" style="margin-top:6px">Thermal: terminations running hot</p></div>
+  </div>
+  <p class="sec" style="margin-top:12px">Example frames from another site, shown from the visual images to the thermal ones.</p>
+</div></section>
+
+<section id="unit"><div class="w"><div class="lab">03</div><h2>Your site plan</h2>
+<p>This is your site plan for Darlington Point: what happens when and where the units sit.</p>
+<h3>Schedule</h3>
+<ol class="steps"><li><span class="when">By 20 January</span><span class="t"><b>Confirm your option</b></span></li><li><span class="when">By 29 January</span><span class="t"><b>Share site data</b><small>Drawings, row layout, fault history and exclusion zones. We confirm dock power together.</small></span></li><li><span class="when">1 Feb to 19 Mar</span><span class="t"><b>Full site inspection</b><small>Includes full site mapping. Four units, approx. 33 site days.</small></span></li><li><span class="when">22 Mar to 2 Apr</span><span class="t"><b>Findings report</b><small>Ranked faults, with visual sightings of damaged cable ties, for your O&amp;M team to repair.</small></span></li><li class="later"><span class="when">April to December</span><span class="t"><b>Resident units <em>optional</em></b><small>One to two more full passes.</small></span></li><li class="later"><span class="when">Later stage</span><span class="t"><b>Vegetation management <em>optional</em></b><small>Considered after the inspection and mapping.</small></span></li></ol>
+<h3>The units</h3>
+<p>Covering approx. 807 ha takes a minimum of four units and four docks. The unit we propose for Darlington Point is our self-docking ground unit, carrying thermal and visual cameras.</p>
+<table><thead><tr><th scope="col">Specification</th><th scope="col">Detail</th></tr></thead><tbody>
+<tr><td>Dimensions (L × W × H)</td><td data-l="Detail">1,200 × 700 × 450 mm</td></tr>
+<tr><td>Mass</td><td data-l="Detail">approx. 80 kg</td></tr>
+<tr><td>Wheel type</td><td data-l="Detail">4 × all-terrain wheels</td></tr>
+<tr><td>Power and charging</td><td data-l="Detail">Sodium or lithium-ion batteries, approx. 6 hours per charge<span style="display:block;font-size:12px;line-height:1.5;color:#4A6B42;margin-top:2px">Depending on terrain and vegetation; self-docking</span></td></tr></tbody></table>
+<h3>How many units</h3>
+<table><thead><tr><th scope="col">Step</th><th scope="col">Units and docks</th><th scope="col">Passes and time on site</th></tr></thead><tbody>
+<tr><td>Full site</td><td data-l="Units">4 minimum, approx. 83 MWp each</td><td data-l="Passes">One full pass, approx. 33 site days</td></tr>
+<tr><td>Pilot, 15 MW</td><td data-l="Units">1</td><td data-l="Passes">One pass, approx. 8 site days</td></tr>
+<tr><td>Resident, rest of 2027</td><td data-l="Units">4, using the same docks</td><td data-l="Passes">Proposed: one to two more full passes between April and December</td></tr></tbody></table>
+<p style="margin-top:12px">One full pass records the thermal and visual images together. With the full site inspection, resident units would bring the total to two or three passes in 2027, assuming the inspection is finished by the end of March.</p>
+<h3>Where the units are based</h3>
+<p>Four docks spread west to east, so each unit works its own quarter of the array and has a shorter drive home to charge.</p>
+<figure class="map"><img src="image-06.jpg" alt="Four proposed docking stations and their working zones on an aerial image of Darlington Point"><svg viewBox="0 0 1906 770" aria-hidden="true"><g transform="translate(605,383)"><circle r="24" fill="#2F4A2B" stroke="#F5F7F2" stroke-width="6"/><text y="11" text-anchor="middle" font-size="30" font-weight="700" fill="#F5F7F2">A</text></g><g transform="translate(845,400)"><circle r="24" fill="#2F4A2B" stroke="#F5F7F2" stroke-width="6"/><text y="11" text-anchor="middle" font-size="30" font-weight="700" fill="#F5F7F2">B</text></g><g transform="translate(1122,446)"><circle r="24" fill="#2F4A2B" stroke="#F5F7F2" stroke-width="6"/><text y="11" text-anchor="middle" font-size="30" font-weight="700" fill="#F5F7F2">C</text></g><g transform="translate(1582,473)"><circle r="24" fill="#2F4A2B" stroke="#F5F7F2" stroke-width="6"/><text y="11" text-anchor="middle" font-size="30" font-weight="700" fill="#F5F7F2">D</text></g></svg><figcaption>Proposed dock positions beside inverter skids, and the quarter of the array each serves (imagery: Google Maps). Positions are approximate, not surveyed.</figcaption></figure>
+<table><thead><tr><th scope="col">Dock</th><th scope="col">Beside inverter skid</th><th scope="col">Where that is</th></tr></thead><tbody>
+<tr><td>A, west</td><td data-l="Skid">423</td><td data-l="Where">Western blocks, just north of the main track</td></tr>
+<tr><td>B, central west</td><td data-l="Skid">433</td><td data-l="Where">At the north-south crossing, just north of the main track</td></tr>
+<tr><td>C, central east</td><td data-l="Skid">131</td><td data-l="Where">Just north of the main track, south of the cleared area</td></tr>
+<tr><td>D, east</td><td data-l="Skid">222</td><td data-l="Where">Eastern section, south of the diagonal track</td></tr>
+</tbody></table>
+<p style="margin-top:16px">All four docks include a Starlink connection. They need a standard power point each, a firm and secure spot, vehicle access and an exclusion zone. Please confirm that each of these skids has a power point we can use.</p></div></section>
+
+<section id="price"><div class="w"><div class="lab">04</div><h2>Investment</h2>
+<p>Only step 1 is needed to get started. Prices are AUD, excluding GST and mobilisation.</p>
+<h3 class="step"><b>1</b> Inspect the site</h3>
+<div class="cols two">
+<div class="card rec"><input id="opt1" aria-label="Full site inspection" type="radio" name="opt" data-name="Full site inspection" data-price="$265,000 plus mobilisation, excl. GST"><h3>Full site inspection</h3><div class="price">$265,000</div><p>The whole site, once. On site 1 February to 19 March 2027; report 22 March to 2 April.</p><label class="pick" for="opt1"></label></div>
+<div class="card"><input id="opt2" aria-label="Pilot, 15 MW" type="radio" name="opt" data-name="Pilot, 15 MW" data-price="$30,000 plus mobilisation, excl. GST"><h3>Or start with a pilot</h3><div class="price">$30,000</div><p>15 MW only. On site 1 to 12 February 2027; report 15 to 26 February.</p><label class="pick" for="opt2"></label></div>
+</div>
+<p>Both include ranked findings, each with an image and a location, and access to the Aptics Console.</p>
+<h3 class="step"><b>2</b> Keep units on site <small>optional, with the full site</small></h3>
+<div class="card addon"><input aria-label="Add resident units" type="checkbox" id="addon"><div class="ar"><h3>Resident units to 31 December 2027</h3><div class="price">+$165,000</div></div><p>One to two more full passes, plus targeted checks to see if a defect is a one-off or a serial issue.</p><label class="pick" for="addon"></label></div>
+<p class="chosen" aria-live="polite">No option selected yet.</p>
+<h3 class="step"><b>3</b> Continue for three years <small>optional, decide after your report</small></h3>
+<p>Thermal and visual inspection at $333,000 a year, $999,000 in total. What you have already paid comes off. Vegetation is not included.</p>
+<table id="term" class="sel0"><thead><tr><th scope="col">If you have paid for</th><th scope="col">Left to pay over three years</th></tr></thead><tbody>
+<tr><td>Full site</td><td data-l="Left to pay">$734,000</td></tr>
+<tr><td>Full site and resident units</td><td data-l="Left to pay">$569,000</td></tr>
+<tr><td>Pilot only</td><td data-l="Left to pay">$969,000</td></tr></tbody></table>
+<ul class="fp">
+<li>Mobilisation is cost plus 10%, estimated before signing, and is not credited.</li>
+<li>The credit applies if the term is signed within 30 days of your final report. The pilot fee is also credited to the full site if ordered within 30 days of the pilot report. Credit terms <span class="tbc">to be confirmed</span>.</li>
+<li>Confirm by 20 January 2027 to hold prices. Dates assume data is cleared by 29 January; prices and site days are confirmed once we have row layout and pitch.</li>
+</ul>
+<p><b>For your budget:</b> $265,000 is about 1% of a year's site output (public market data, a guide only). Suggested line: 2027 inspection and fire-risk reduction.</p>
+<h3>Key terms</h3>
+<ul class="terms"><li>Not binding until both parties sign a contract with Aptics Aus Pty Ltd (ABN 38 701 578 207).</li><li>A visual and thermal record on the day, not a certified engineering assessment. The first pass is a baseline and assigns no responsibility.</li><li>Liability is capped at the contract price, or recoverable insurance if higher, with no indirect loss.</li><li>Units, sensors and software remain Aptics' property. Edify and Octopus may use reports and images for any site purpose, including warranty and insurance claims. Repairs and electrical work are excluded.</li></ul>
+
+</div></section>
+
+<section id="veg"><div class="w"><div class="lab">05</div><h2>Later stage: vegetation management (optional)</h2>
+<p>Once the full site inspection, which includes full site mapping, is complete, we could then look at adding vegetation management: cutting the strips under the array alongside your existing mowing.</p>
+<h3>What it would take</h3>
+<table><thead><tr><th scope="col">Item</th><th scope="col">At Darlington Point</th></tr></thead><tbody>
+<tr><td>Minimum units</td><td data-l="Detail">2</td></tr>
+<tr><td>Peak cadence</td><td data-l="Detail">Two cuts a year, matching your current program</td></tr>
+<tr><td>Time for each cut</td><td data-l="Detail">Approx. 67 days with two units, within your current 14 to 16 week window</td></tr>
+<tr><td>Scheduling</td><td data-l="Detail">Cutting and inspection run as separate passes</td></tr>
+<tr><td>Area covered</td><td data-l="Detail">Under-array strips; your mowers keep the open ground and asset protection zones</td></tr>
+<tr><td>Indicative price</td><td data-l="Detail"><b>$120,000 a year</b> for two cuts, AUD excl. GST, plus mobilisation. To be confirmed after a site trial.</td></tr></tbody></table>
+<h3>What it helps with</h3>
+<table><thead><tr><th scope="col">Item</th><th scope="col">At Darlington Point</th></tr></thead><tbody>
+<tr><td>Fire risk</td><td data-l="Detail">Less grass and weed fuel under the modules, close to cables and connectors</td></tr>
+<tr><td>Government compliance</td><td data-l="Detail">Supports consent SSD 8392, condition 23 (Asset Protection Zone)</td></tr>
+<tr><td>Insurance compliance</td><td data-l="Detail">Planned to your policy's vegetation conditions (please share)</td></tr></tbody></table>
+<p style="margin-top:12px">Unit numbers and timing are planning estimates, assuming two runs along each row and operation seven days a week. Vegetation management is priced separately from the inspection, resident units and three-year term, and needs no decision now.</p></div></section>
+
+<section id="next"><div class="w"><div class="lab">06</div><h2>What happens next</h2>
+<p>To start, confirm the full site inspection by 20 January 2027. Four steps take us from this draft to agreed dates.</p>
+<table><thead><tr><th scope="col">When</th><th scope="col">Action</th></tr></thead><tbody>
+<tr><td>Christmas break</td><td data-l="Action">Review this document and send comments</td></tr>
+<tr><td>Early January</td><td data-l="Action">Meet to agree scope, and confirm power at the four dock skids; time <span class="tbc">to be confirmed</span></td></tr>
+<tr><td>January</td><td data-l="Action">Share as-built drawings, row layout (KML or CAD), fault history and exclusion areas</td></tr>
+<tr><td>By 20 January 2027</td><td data-l="Action">Confirm to hold these prices; dates follow once we have your row layout</td></tr></tbody></table>
+<h3>Your Aptics team</h3>
+<div class="team" style="margin-top:32px">
+    <div><img src="image-07.png" alt=""><b>Phillip Wagstaff</b>Head of Commercial · your contact</div>
+    <div><img src="image-08.png" alt=""><b>Jonathan Green</b>Founder &amp; Director</div>
+    <div><img src="image-09.png" alt=""><b>Steven Ducat</b>Founder &amp; Director</div>
+    <div><img src="image-10.png" alt=""><b>Bella Poll</b>Associate</div>
+    <div><img src="image-11.png" alt=""><b>Dutliff Boshoff</b>Data and Analytics Lead</div>
+    <div><img src="image-12.png" alt=""><b>Laurence Gonano</b>Functional Safety Engineer</div>
+    <div><img src="image-13.png" alt=""><b>Samuel Wood</b>Field Deployment Engineer</div>
+  </div>
+<div class="cta" id="choice"><h3>Your selection</h3>
+<p class="chosen big" aria-live="polite">No option selected yet.</p>
+<p><a href="#price">Choose or change your option</a></p>
+<p>To hold these prices, confirm by 20 January 2027. Contact Phillip Wagstaff at <a href="mailto:phillip@aptics.energy">phillip@aptics.energy</a>.</p>
+<button type="button" class="dl" onclick="window.print()">Download PDF</button></div></div></section>
+</main>
+<footer><div class="w"><img src="image-14.png" alt="Aptics"><p>Phillip Wagstaff, Aptics AUS Pty Ltd<br><a href="mailto:phillip@aptics.energy">phillip@aptics.energy</a> · +61 478 877 779 · <a href="https://www.aptics.energy">aptics.energy</a></p><p style="margin-top:16px">Commercial in confidence. Prepared for Edify Energy and Octopus Australia.</p></div></footer>
+<script>
+(function(){
+  var BLOCKS=[
+    [[570,130],[660,138],[970,180],[970,208],[860,212],[850,243],[570,258]],
+    [[487,172],[570,165],[570,258],[500,260],[465,250],[490,200]],
+    [[385,262],[500,264],[500,345],[415,335],[385,300]],
+    [[505,322],[740,314],[740,440],[620,430],[510,410]],
+    [[740,255],[930,260],[930,440],[740,440]],
+    [[932,262],[1110,285],[1110,490],[932,470]],
+    [[1112,300],[1210,330],[1375,345],[1375,515],[1265,515],[1210,440],[1112,430]],
+    [[520,408],[790,442],[990,490],[1170,496],[1165,520],[990,535],[790,540],[700,500],[520,446]],
+    [[1395,346],[1520,360],[1750,400],[1750,470],[1395,495]],
+    [[1385,505],[1465,495],[1760,424],[1810,422],[1805,535],[1745,600],[1560,635],[1390,600]],
+    [[348,522],[500,492],[735,575],[735,620],[555,590],[348,575]],
+    [[755,602],[835,622],[930,666],[925,740],[880,740],[755,700]],
+    [[1275,556],[1350,556],[1350,600],[1275,600]]
+  ];
+  var IW=1906,IH=782,PITCH=7,NR=4;
+  var img=new Image(),imgOk=false;img.onload=function(){imgOk=true;};img.src="image-15.jpg";
+  function lanesFor(poly,bi){var ys=poly.map(function(p){return p[1];}),y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys),out=[];
+    for(var y=y0+PITCH/2;y<y1;y+=PITCH){var xs=[];for(var i=0;i<poly.length;i++){var a=poly[i],b=poly[(i+1)%poly.length];
+      if((a[1]-y)*(b[1]-y)<0)xs.push(a[0]+(b[0]-a[0])*(y-a[1])/(b[1]-a[1]));}
+      xs.sort(function(p,q){return p-q;});
+      for(var j=0;j+1<xs.length;j+=2){var l=xs[j+1]-xs[j]-6;if(l>8)out.push({y:y,x0:xs[j]+3,x1:xs[j+1]-3,len:l,block:bi+1,n:0});}}
+    return out;}
+  var B=BLOCKS.map(function(p,i){var ls=lanesFor(p,i),t=ls.reduce(function(s,l){return s+l.len;},0);return{n:i+1,poly:p,ls:ls,len:t};});
+  var RN=0;B.forEach(function(b){b.ls.forEach(function(l){l.n=++RN;});});var TOT=B.reduce(function(s,b){return s+b.len;},0),order=B.slice().sort(function(a,b){return a.poly[0][0]-b.poly[0][0];}),R=[];
+  var cx=function(b){return b.poly.reduce(function(s,p){return s+p[0];},0)/b.poly.length;};
+  order=B.slice().sort(function(p,q){return cx(p)-cx(q);});
+  ["A","B","C","D"].forEach(function(n){R.push({name:n,blocks:[],len:0});});
+  var acc=0,west=[],east=[];order.forEach(function(b){if(acc+b.len/2<=TOT/2){west.push(b);acc+=b.len;}else east.push(b);});
+  function give(list,ag){list.forEach(function(b){var m=ag[0];ag.forEach(function(x){if(x.len<m.len)m=x;});m.blocks.push(b);m.len+=b.len;});}
+  var k=0,run=0;order.forEach(function(b){if(k<3&&run+b.len/2>TOT*(k+1)/4)k++;R[k].blocks.push(b);R[k].len+=b.len;run+=b.len;});
+  R.forEach(function(r){var path=[],d=0,dir=1;r.blocks.forEach(function(b){b.ls.forEach(function(l){var a=dir>0?l.x0:l.x1,e=dir>0?l.x1:l.x0;
+    if(path.length){var p=path[path.length-1],t=Math.hypot(a-p.x2,l.y-p.y2);path.push({x1:p.x2,y1:p.y2,x2:a,y2:l.y,d0:d,len:t});d+=t;}
+    path.push({x1:a,y1:l.y,x2:e,y2:l.y,d0:d,len:l.len,lane:l});d+=l.len;dir=-dir;});});r.path=path;r.L=d;});
+  var LMAX=Math.max.apply(null,R.map(function(r){return r.L;}));
+  var seed=7;function rnd(){seed=(seed*16807)%2147483647;return(seed-1)/2147483646;}
+  var CAUSES=["Burnt connector","Loose connection","Damaged module","Hot termination"],F=[],id=0;
+  R.forEach(function(r){r.path.forEach(function(s){if(!s.lane)return;var o=0;while(true){o+=-Math.log(1-rnd())*1500;if(o>s.len)break;
+    var dt=+(4+Math.pow(rnd(),2.2)*48).toFixed(1);
+    F.push({id:"DP-"+String(++id).padStart(3,"0"),d:s.d0+o,r:r,x:s.x1+(s.x2-s.x1)*(o/s.len),y:s.y1,dt:dt,cause:CAUSES[Math.floor(rnd()*4)],block:"B"+String(s.lane.block).padStart(2,"0"),row:"R"+String(s.lane.n).padStart(3,"0")});}});});
+  function sev(dt){return dt>=30?"#B5432F":dt>=10?"#D9962B":"#3E8DB8";}
+  function act(dt){return dt>=30?"Isolate and replace now":dt>=10?"Repair at next visit":"Watch next pass";}
+  var g=function(i){return document.getElementById(i);},cv=g("map"),ctx=cv.getContext("2d"),W,H,sc,ox,oy;
+  var VX0=330,VX1=1850,VY0=100,VY1=760;
+  var DOCKS=[{x:605,y:395,n:"A"},{x:845,y:412,n:"B"},{x:1122,y:458,n:"C"},{x:1582,y:485,n:"D"}];
+  var BL=g("blk");BL.style.gridTemplateColumns="repeat("+B.length+",1fr)";
+  BL.innerHTML=B.map(function(b){return'<div id="bk'+b.n+'"><b>B'+String(b.n).padStart(2,"0")+'</b><i><u style="width:0%"></u></i></div>';}).join("");
+  function fit(){var r=cv.getBoundingClientRect(),dpr=window.devicePixelRatio||1;if(!r.width)return;W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    sc=Math.min(W/(VX1-VX0),(H-40)/(VY1-VY0));ox=(W-(VX1-VX0)*sc)/2-VX0*sc;oy=(H-(VY1-VY0)*sc)/2-VY0*sc+8;}
+  function X(x){return ox+x*sc;}function Y(y){return oy+y*sc;}
+  var prog=0,rate=1,playing=true,last=0,DUR=150,shown=-1,tab="ops",autoloop=true,endT=0;
+  window.APT={B:B,F:F,sev:sev,VX0:VX0,VX1:VX1,VY0:VY0,VY1:VY1,img:img};
+  function pos(r,d){if(d>=r.L){var q=r.path[r.path.length-1];return{x:q.x2,y:q.y2,done:1};}
+    for(var i=0;i<r.path.length;i++){var s=r.path[i];if(s.d0+s.len>=d){var f=s.len?(d-s.d0)/s.len:0;return{x:s.x1+(s.x2-s.x1)*f,y:s.y1+(s.y2-s.y1)*f,seg:s};}}return{x:r.path[0].x1,y:r.path[0].y1};}
+  function draw(){
+    if(!W)return;ctx.clearRect(0,0,W,H);ctx.fillStyle="#C9D0C4";ctx.fillRect(0,0,W,H);
+    var top=Y(VY0),hh=(VY1-VY0)*sc;ctx.save();ctx.beginPath();ctx.rect(0,top,W,hh);ctx.clip();
+    if(imgOk)ctx.drawImage(img,X(0),Y(0),IW*sc,IH*sc);ctx.fillStyle="rgba(39,48,38,.18)";ctx.fillRect(0,top,W,hh);ctx.restore();
+    var dists=R.map(function(r){return Math.min(r.L,prog*LMAX);}),cur={},done=0,bd={};
+    ctx.lineCap="butt";ctx.lineWidth=Math.max(1.2,PITCH*sc*.95);
+    R.forEach(function(r,ri){var d=dists[ri];r.path.forEach(function(s){if(!s.lane)return;var f=Math.max(0,Math.min(1,(d-s.d0)/s.len));
+      ctx.strokeStyle="rgba(232,237,227,.62)";ctx.beginPath();ctx.moveTo(X(s.x1),Y(s.y1));ctx.lineTo(X(s.x2),Y(s.y2));ctx.stroke();
+      if(f>0){ctx.strokeStyle="#4A6B42";ctx.beginPath();ctx.moveTo(X(s.x1),Y(s.y1));ctx.lineTo(X(s.x1+(s.x2-s.x1)*f),Y(s.y1+(s.y2-s.y1)*f));ctx.stroke();done+=f*s.len;bd[s.lane.block]=(bd[s.lane.block]||0)+f*s.len;}});});
+    ctx.lineWidth=1;ctx.strokeStyle="rgba(39,48,38,.75)";
+    B.forEach(function(b){ctx.beginPath();b.poly.forEach(function(p,i){i?ctx.lineTo(X(p[0]),Y(p[1])):ctx.moveTo(X(p[0]),Y(p[1]));});ctx.closePath();ctx.stroke();});
+    DOCKS.forEach(function(k){ctx.fillStyle="#273026";ctx.fillRect(X(k.x)-5,Y(k.y)-5,10,10);ctx.font="500 10px Noto Sans,sans-serif";ctx.textAlign="center";ctx.fillStyle="#fff";ctx.strokeStyle="rgba(39,48,38,.8)";ctx.lineWidth=3;ctx.strokeText("Dock "+k.n,X(k.x),Y(k.y)+18);ctx.fillText("Dock "+k.n,X(k.x),Y(k.y)+18);});
+    var nf=0,nc=0;F.forEach(function(f){if(dists[R.indexOf(f.r)]>=f.d){nf++;if(f.dt>=30)nc++;ctx.fillStyle=sev(f.dt);ctx.strokeStyle="#fff";ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(X(f.x),Y(f.y),4,0,7);ctx.fill();ctx.stroke();}});
+    var rows="";
+    R.forEach(function(r,ri){var p=pos(r,dists[ri]),rw=p.seg&&p.seg.lane?p.seg.lane.n:0;if(p.seg&&p.seg.lane)cur[p.seg.lane.block]=1;
+      ctx.fillStyle="#3E8DB8";ctx.strokeStyle="#fff";ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(X(p.x),Y(p.y),7,0,7);ctx.fill();ctx.stroke();
+      var tw=58,tx=X(p.x)-tw/2,ty=Y(p.y)-30;ctx.fillStyle="#fff";ctx.fillRect(tx,ty,tw,17);ctx.fillStyle="#273026";ctx.font="700 11px Noto Sans,sans-serif";ctx.textAlign="center";ctx.fillText("Agent "+r.name,X(p.x),ty+12.5);
+      rows+='<div class="r"><span>'+r.name+'</span><span>'+(p.done?"Pass complete":rw?"Scanning row "+rw:"Moving to next row")+'</span></div>';});
+    ctx.font="700 10px Noto Sans,sans-serif";ctx.textAlign="center";
+    var bw=(W-24)/B.length;B.forEach(function(b,i){var cx=12+bw*(i+.5);ctx.fillStyle=cur[b.n]?"#3E8DB8":"#273026";ctx.fillText("B"+String(b.n).padStart(2,"0"),cx,16);
+      var e=g("bk"+b.n);if(e){e.className=cur[b.n]?"on":"";e.querySelector("u").style.width=Math.round((bd[b.n]||0)/b.len*100)+"%";}});
+    var pc=Math.round(done/TOT*1000)/10;
+    g("c-clock").textContent=pc.toFixed(1)+"% scanned";g("t-cov").textContent=pc.toFixed(1)+"%";g("t-f").textContent=nf+" ("+nc+" critical)";g("c-nf").textContent=nf?"("+nf+")":"";
+    var ks=Object.keys(cur);g("t-blk").textContent=ks.length?ks.map(function(k){return"B"+String(k).padStart(2,"0");}).join(", "):(prog>=1?"Complete":"—");
+    g("t-rov").innerHTML=rows;g("c-scrub").value=Math.round(prog*1000);
+    if(nf!==shown){shown=nf;var h="",list=F.filter(function(f){return dists[R.indexOf(f.r)]>=f.d;}).sort(function(a,b){return b.dt-a.dt;});
+      list.forEach(function(f){h+='<tr><td>'+f.id+'</td><td><span class="sev" style="background:'+sev(f.dt)+'"></span>'+f.dt+'</td><td>'+f.cause+'</td><td>'+f.block+'</td><td>'+f.row+'</td><td>'+act(f.dt)+'</td></tr>';});
+      g("f-body").innerHTML=h||'<tr><td colspan="6">No findings yet on this pass.</td></tr>';}
+    g("c-play").textContent=playing?"Pause":(prog>=1?"Replay":"Play");
+  }
+  function tick(t){if(playing&&last){prog=Math.min(1,prog+(t-last)/1000*rate/DUR);if(prog>=1)playing=false;}if(prog>=1&&autoloop){if(!endT)endT=t;else if(t-endT>5000){prog=0;shown=-1;playing=true;endT=0;}}last=t;if(tab==="ops")draw();requestAnimationFrame(tick);}
+  document.querySelectorAll("#console .chip[data-r]").forEach(function(b){b.addEventListener("click",function(){rate=+b.dataset.r;document.querySelectorAll("#console .chip[data-r]").forEach(function(x){x.classList.toggle("on",x===b);});});});
+  g("c-play").addEventListener("click",function(){autoloop=false;if(prog>=1){prog=0;shown=-1;playing=true;}else playing=!playing;});
+  g("c-badge").addEventListener("click",function(){prog=0;shown=-1;playing=true;last=0;draw();});
+  g("c-scrub").addEventListener("input",function(){autoloop=false;prog=this.value/1000;shown=-1;playing=false;draw();});
+  document.querySelectorAll("#console .tabs button").forEach(function(b){b.addEventListener("click",function(){tab=b.dataset.t;document.querySelectorAll("#console .tabs button").forEach(function(x){x.classList.toggle("on",x===b);});g("p-ops").classList.toggle("on",tab==="ops");g("p-find").classList.toggle("on",tab==="find");if(tab==="ops"){fit();draw();}});});
+  window.addEventListener("resize",function(){fit();draw();});
+  window.addEventListener("aptics-unlock",function(){prog=0;shown=-1;playing=true;last=0;endT=0;fit();draw();});
+  try{if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){playing=false;autoloop=false;prog=.55;}}catch(e){}
+  fit();requestAnimationFrame(tick);
+  var obs=setInterval(function(){if(g("page")&&!g("page").classList.contains("hidden")){fit();draw();clearInterval(obs);}},200);
+})();
+</script><script>(function(){var R=[].slice.call(document.querySelectorAll('input[name=opt]')),A=document.getElementById('addon'),T=document.getElementById('term');
+function up(e){if(e.target===A&&A.checked)R[0].checked=true;else if(e.target===R[1])A.checked=false;
+var i=R.findIndex(function(r){return r.checked});if(i<0)return;
+var t='Selected: '+R[i].dataset.name+' \u00b7 '+R[i].dataset.price;
+if(A.checked)t='Selected: Full site inspection plus resident units \u00b7 $430,000 plus mobilisation, excl. GST';
+T.className='sel'+i+(A.checked?' add':'');document.querySelectorAll('.chosen').forEach(function(x){x.textContent=t;});}
+window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true})});R.concat(A).forEach(function(r){r.addEventListener('change',up);});})();</script></body></html>
