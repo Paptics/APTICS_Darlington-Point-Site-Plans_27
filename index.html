@@ -195,6 +195,14 @@ ol.steps li.later .t::before{background:#fff;border:2px solid #2F4A2B;width:10px
 ol.steps b{display:block;font-size:16px;color:#2F4A2B} ol.steps em{font-style:normal;font-weight:400;font-size:13px;color:#4A6B42;margin-left:6px} ol.steps small{display:block;font-size:14px;color:#273026}
 @media(max-width:600px){ol.steps li{grid-template-columns:1fr;padding-left:26px} ol.steps .when{text-align:left;padding:0} ol.steps .t{border-left:0;padding:0 0 18px} ol.steps .t::before{left:-24px;top:-17px}}
 .card .pick::before{content:"";position:absolute;inset:0;border-radius:14px;cursor:pointer}
+.oc.three{grid-template-columns:repeat(3,1fr)}@media(max-width:760px){.oc.three{grid-template-columns:1fr}}
+.g{background:#fff;border:1px solid #CFD8CA;border-radius:14px;overflow:hidden;margin-top:12px}
+.gr{display:grid;grid-template-columns:230px 1fr;border-top:1px solid #E8EDE3;align-items:center}.gr:first-child{border:0;background:#E8EDE3}
+.gl{padding:10px 14px;font-size:14px;line-height:1.35}.gl b{display:block;color:#2F4A2B}.gl small{color:#4A6B42}
+.gm{display:grid;grid-template-columns:repeat(12,1fr);font-size:11px;font-weight:700;text-align:center;color:#2F4A2B}
+.gt{position:relative;height:42px;background:repeating-linear-gradient(90deg,transparent 0 calc(8.333% - 1px),#E8EDE3 calc(8.333% - 1px) 8.333%)}
+.gt i{position:absolute;top:11px;height:20px;border-radius:6px;background:#2F4A2B;min-width:10px}.gt i.y{background:#B9C6B4}.gt i.o{background:#fff;border:2px dashed #3E8DB8}
+@media(max-width:760px){.gr{grid-template-columns:1fr}.gr:first-child .gl{display:none}}@media print{.g{break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style></head><body>
 <nav><div class="w"><img src="image-01.png" alt="Aptics"><a href="#now">Overview</a><a href="#work">What you get</a><a href="#unit">Site plan</a><a href="#price">Investment</a><a href="#veg">Vegetation</a><a href="#next">Next steps</a><span class="valid">Valid to <b>20 Jan 2027</b></span></div></nav>
 <header class="hero"><div class="w">
@@ -210,17 +218,12 @@ ol.steps b{display:block;font-size:16px;color:#2F4A2B} ol.steps em{font-style:no
 <section id="now"><div class="w"><div class="lab">01</div><h2>Overview</h2>
 <p>Thank you for hosting us at Darlington Point on 15 December. Thermal inspection from beneath the panels would complement your current checks, giving early sight of connector and cable faults that can affect output and fire risk.</p>
 <p>We propose a one-off full site baseline inspection, with the option to keep units on site afterwards. It works alongside your current O&amp;M program: we find and rank the faults, and your O&amp;M team repairs them. Vegetation management can follow at a later stage.</p>
-<h3>Priority outcomes for Darlington Point</h3>
-<table><thead><tr><th scope="col">Outcome</th><th scope="col">How the Aptics inspection helps</th></tr></thead><tbody>
-<tr><td>1. Reduce fire risk</td><td data-l="How">Images connectors, terminations and fuses from underneath to find hot spots early, so your team can fix the highest-risk faults first.</td></tr>
-<tr><td>2. Recover lost output</td><td data-l="How">Gives each fault an image and its block, row and string, so repairs can be planned quickly and lost generation restored sooner.</td></tr>
-<tr><td>3. Hold evidence</td><td data-l="How">Creates a dated thermal and visual record of the under-panel wiring, to support warranty and insurance claims and to compare later passes against.</td></tr>
-<tr><td>4. Save inspection time</td><td data-l="How">Reduces the walking needed to check under-panel wiring, leaving your technicians more time for repairs and mechanical checks.</td></tr></tbody></table></div></section>
+<h3>Priority outcomes for Darlington Point</h3><table><thead><tr><th scope="col">Outcome</th><th scope="col">How Aptics helps</th></tr></thead><tbody><tr><td>1. Reduce underperformance</td><td data-l="How">Finds faults under the panels and gives each its block, row and string, so lost generation can be restored sooner.</td></tr><tr><td>2. Reduce fire risk and support compliance</td><td data-l="How">Finds hot connections early. Optional under-array cutting reduces the fuel beneath them and supports your Asset Protection Zone obligations. A dated record supports warranty and insurance claims.</td></tr><tr><td>3. Keep your team on repairs and maintenance</td><td data-l="How">Your team goes straight to located faults instead of searching for them. With the optional cutting, they also spend less time mowing under the panels.</td></tr></tbody></table></div></section>
 
 <section id="work"><div class="w"><div class="lab">02</div><h2>What you would receive</h2>
 <p>A ranked list of faults across the array, each with an image and a location, so your team knows what to fix and where. Thermal and visual cameras work in the same run, looking up at connectors, terminations and string looms, with a visual check for damaged modules. Scan days are set around export caps and planned maintenance, with the array under load. You receive a written report within 14 days.</p>
 <h3>What you see</h3>
-<p>Findings are ranked and tied to a block and row in the Aptics Console. The replay shows four units making one inspection pass, each from its own dock (positions in section 03).</p>
+<p>Findings appear in the Aptics Console by block and row. The replay shows four units making one inspection pass, each from its own dock (positions in section 03).</p>
 <div class="cons" id="hero-console" style="margin-top:32px">
     <div class="hd"><img src="image-01.png" alt="Aptics"><span>Console · <b>Darlington Point Solar Farm</b></span><span class="sp"></span><span id="c-clock">0% scanned</span><button type="button" class="badge" id="c-badge" title="Restart the replay" style="border:0;cursor:pointer;font-family:inherit">REPLAY ↻</button></div>
     <div class="tabs"><button type="button" class="on" data-t="ops">Operations</button><button type="button" data-t="find">Findings <span id="c-nf"></span></button></div>
@@ -262,7 +265,7 @@ ol.steps b{display:block;font-size:16px;color:#2F4A2B} ol.steps em{font-style:no
 <section id="unit"><div class="w"><div class="lab">03</div><h2>Your site plan</h2>
 <p>This is your site plan for Darlington Point: what happens when and where the units sit.</p>
 <h3>Schedule</h3>
-<ol class="steps"><li><span class="when">By 20 January</span><span class="t"><b>Confirm your option</b></span></li><li><span class="when">By 29 January</span><span class="t"><b>Share site data</b><small>Drawings, row layout, fault history and exclusion zones. We confirm dock power together.</small></span></li><li><span class="when">1 Feb to 19 Mar</span><span class="t"><b>Full site inspection</b><small>Includes full site mapping. Four units, approx. 33 site days.</small></span></li><li><span class="when">22 Mar to 2 Apr</span><span class="t"><b>Findings report</b><small>Ranked faults, with visual sightings of damaged cable ties, for your O&amp;M team to repair.</small></span></li><li class="later"><span class="when">April to December</span><span class="t"><b>Resident units <em>optional</em></b><small>One to two more full passes.</small></span></li><li class="later"><span class="when">Later stage</span><span class="t"><b>Vegetation management <em>optional</em></b><small>Considered after the inspection and mapping.</small></span></li></ol>
+<div class="g"><div class="gr"><div class="gl"><b>2027</b></div><div class="gm" style="padding:10px 0"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div><div class="gr"><div class="gl"><b>Confirm your option</b><small>By 20 January</small></div><div class="gt"><i class="y" style="left:0%;width:5.3%"></i></div></div><div class="gr"><div class="gl"><b>Share site data</b><small>By 29 January<br>Drawings, row layout, fault history, exclusion zones; dock power</small></div><div class="gt"><i class="y" style="left:5.3%;width:2.5%"></i></div></div><div class="gr"><div class="gl"><b>Full site inspection</b><small>1 Feb to 19 Mar<br>Four units, about 33 site days</small></div><div class="gt"><i class="" style="left:8.3%;width:13.4%"></i></div></div><div class="gr"><div class="gl"><b>Findings report</b><small>22 Mar to 2 Apr<br>Ranked faults for your O&amp;M team to repair</small></div><div class="gt"><i class="" style="left:22.5%;width:2.8%"></i></div></div><div class="gr"><div class="gl"><b>Resident units (optional)</b><small>April to December<br>One to two more full passes</small></div><div class="gt"><i class="o" style="left:25.0%;width:75.0%"></i></div></div></div>
 <h3>The units</h3>
 <p>Covering approx. 807 ha takes a minimum of four units and four docks. The unit we propose for Darlington Point is our self-docking ground unit, carrying thermal and visual cameras.</p>
 <table><thead><tr><th scope="col">Specification</th><th scope="col">Detail</th></tr></thead><tbody>
@@ -275,7 +278,7 @@ ol.steps b{display:block;font-size:16px;color:#2F4A2B} ol.steps em{font-style:no
 <tr><td>Full site</td><td data-l="Units">4 minimum, approx. 83 MWp each</td><td data-l="Passes">One full pass, approx. 33 site days</td></tr>
 <tr><td>Pilot, 15 MW</td><td data-l="Units">1</td><td data-l="Passes">One pass, approx. 8 site days</td></tr>
 <tr><td>Resident, rest of 2027</td><td data-l="Units">4, using the same docks</td><td data-l="Passes">Proposed: one to two more full passes between April and December</td></tr></tbody></table>
-<p style="margin-top:12px">One full pass records the thermal and visual images together. With the full site inspection, resident units would bring the total to two or three passes in 2027, assuming the inspection is finished by the end of March.</p>
+<p style="margin-top:12px">With the full site inspection, resident units would bring the total to two or three passes in 2027, assuming the inspection is finished by the end of March.</p>
 <h3>Where the units are based</h3>
 <p>Four docks spread west to east, so each unit works its own quarter of the array and has a shorter drive home to charge.</p>
 <figure class="map"><img src="image-06.jpg" alt="Four proposed docking stations and their working zones on an aerial image of Darlington Point"><svg viewBox="0 0 1906 770" aria-hidden="true"><g transform="translate(605,383)"><circle r="24" fill="#2F4A2B" stroke="#F5F7F2" stroke-width="6"/><text y="11" text-anchor="middle" font-size="30" font-weight="700" fill="#F5F7F2">A</text></g><g transform="translate(845,400)"><circle r="24" fill="#2F4A2B" stroke="#F5F7F2" stroke-width="6"/><text y="11" text-anchor="middle" font-size="30" font-weight="700" fill="#F5F7F2">B</text></g><g transform="translate(1122,446)"><circle r="24" fill="#2F4A2B" stroke="#F5F7F2" stroke-width="6"/><text y="11" text-anchor="middle" font-size="30" font-weight="700" fill="#F5F7F2">C</text></g><g transform="translate(1582,473)"><circle r="24" fill="#2F4A2B" stroke="#F5F7F2" stroke-width="6"/><text y="11" text-anchor="middle" font-size="30" font-weight="700" fill="#F5F7F2">D</text></g></svg><figcaption>Proposed dock positions beside inverter skids, and the quarter of the array each serves (imagery: Google Maps). Positions are approximate, not surveyed.</figcaption></figure>
@@ -291,27 +294,21 @@ ol.steps b{display:block;font-size:16px;color:#2F4A2B} ol.steps em{font-style:no
 <p>Only step 1 is needed to get started. Prices are AUD, excluding GST and mobilisation.</p>
 <h3 class="step"><b>1</b> Inspect the site</h3>
 <div class="cols two">
-<div class="card rec"><input id="opt1" aria-label="Full site inspection" type="radio" name="opt" data-name="Full site inspection" data-price="$265,000 plus mobilisation, excl. GST"><h3>Full site inspection</h3><div class="price">$265,000</div><p>The whole site, once. On site 1 February to 19 March 2027; report 22 March to 2 April.</p><label class="pick" for="opt1"></label></div>
+<div class="card rec"><span class="tag s">Recommended</span><input id="opt1" aria-label="Full site inspection" type="radio" name="opt" data-name="Full site inspection" data-price="$265,000 plus mobilisation, excl. GST"><h3>Full site inspection</h3><div class="price">$265,000</div><p>The whole site, once. On site 1 February to 19 March 2027; report 22 March to 2 April.</p><label class="pick" for="opt1"></label></div>
 <div class="card"><input id="opt2" aria-label="Pilot, 15 MW" type="radio" name="opt" data-name="Pilot, 15 MW" data-price="$30,000 plus mobilisation, excl. GST"><h3>Or start with a pilot</h3><div class="price">$30,000</div><p>15 MW only. On site 1 to 12 February 2027; report 15 to 26 February.</p><label class="pick" for="opt2"></label></div>
 </div>
-<p>Both include ranked findings, each with an image and a location, and access to the Aptics Console.</p>
+<p>Both include access to the Aptics Console.</p><p><b>For your budget:</b> $265,000 plus mobilisation is about the value of 1% of one year's site output (public market data, a guide only). The case also rests on finding hot connections early and saving your team time searching for faults.</p><p><b>Suggested budget line:</b> 2027 inspection and fire-risk reduction.</p>
 <h3 class="step"><b>2</b> Keep units on site <small>optional, with the full site</small></h3>
-<div class="card addon"><input aria-label="Add resident units" type="checkbox" id="addon"><div class="ar"><h3>Resident units to 31 December 2027</h3><div class="price">+$165,000</div></div><p>One to two more full passes, plus targeted checks to see if a defect is a one-off or a serial issue.</p><label class="pick" for="addon"></label></div>
+<div class="card addon"><input aria-label="Add resident units" type="checkbox" id="addon"><div class="ar"><h3>Resident units to 31 December 2027</h3><div class="price">+$165,000</div></div><p>One to two more full passes, plus targeted checks to see if a defect is a one-off or a serial issue.</p><p><b>Full site and resident units: $430,000</b> plus mobilisation, excl. GST.</p><label class="pick" for="addon"></label></div>
 <p class="chosen" aria-live="polite">No option selected yet.</p>
-<h3 class="step"><b>3</b> Continue for three years <small>optional, decide after your report</small></h3>
-<p>Thermal and visual inspection at $333,000 a year, $999,000 in total. What you have already paid comes off. Vegetation is not included.</p>
-<table id="term" class="sel0"><thead><tr><th scope="col">If you have paid for</th><th scope="col">Left to pay over three years</th></tr></thead><tbody>
+<p>A three-year option is available after your report (<a href="#three-year">see below</a>).</p>
+<h3>Key terms</h3>
+<ul class="terms"><li>Mobilisation is cost plus 10%, estimated before signing, and is not credited.</li><li>The pilot fee is credited to the full site if ordered within 30 days of the pilot report. Credit terms are confirmed in the contract.</li><li>Confirm by 20 January 2027 to hold prices. Dates assume data is cleared by 29 January; prices and site days are confirmed once we have row layout and pitch.</li><li>Not binding until both parties sign a contract with Aptics Aus Pty Ltd (ABN 38 701 578 207).</li><li>A visual and thermal record on the day, not a certified engineering assessment. The first pass is a baseline and assigns no responsibility.</li><li>Liability is capped at the contract price, or recoverable insurance if higher, with no indirect loss.</li><li>Units, sensors and software remain Aptics' property. Edify and Octopus may use reports and images for any site purpose, including warranty and insurance claims. Repairs and electrical work are excluded.</li></ul><h3 id="three-year">Three-year option</h3>
+<p>Thermal and visual inspection at $333,000 a year, $999,000 in total. What you have already paid comes off.</p>
+<table id="term" class=""><thead><tr><th scope="col">If you have paid for</th><th scope="col">Left to pay over three years</th></tr></thead><tbody>
 <tr><td>Full site</td><td data-l="Left to pay">$734,000</td></tr>
 <tr><td>Full site and resident units</td><td data-l="Left to pay">$569,000</td></tr>
-<tr><td>Pilot only</td><td data-l="Left to pay">$969,000</td></tr></tbody></table>
-<ul class="fp">
-<li>Mobilisation is cost plus 10%, estimated before signing, and is not credited.</li>
-<li>The credit applies if the term is signed within 30 days of your final report. The pilot fee is also credited to the full site if ordered within 30 days of the pilot report. Credit terms <span class="tbc">to be confirmed</span>.</li>
-<li>Confirm by 20 January 2027 to hold prices. Dates assume data is cleared by 29 January; prices and site days are confirmed once we have row layout and pitch.</li>
-</ul>
-<p><b>For your budget:</b> $265,000 is about 1% of a year's site output (public market data, a guide only). Suggested line: 2027 inspection and fire-risk reduction.</p>
-<h3>Key terms</h3>
-<ul class="terms"><li>Not binding until both parties sign a contract with Aptics Aus Pty Ltd (ABN 38 701 578 207).</li><li>A visual and thermal record on the day, not a certified engineering assessment. The first pass is a baseline and assigns no responsibility.</li><li>Liability is capped at the contract price, or recoverable insurance if higher, with no indirect loss.</li><li>Units, sensors and software remain Aptics' property. Edify and Octopus may use reports and images for any site purpose, including warranty and insurance claims. Repairs and electrical work are excluded.</li></ul>
+<tr><td>Pilot only</td><td data-l="Left to pay">$969,000</td></tr></tbody></table><p class="fp">The credit applies if the term is signed within 30 days of your final report. Vegetation is not included.</p>
 
 </div></section>
 
@@ -320,20 +317,20 @@ ol.steps b{display:block;font-size:16px;color:#2F4A2B} ol.steps em{font-style:no
 <h3>What it would take</h3>
 <table><thead><tr><th scope="col">Item</th><th scope="col">At Darlington Point</th></tr></thead><tbody>
 <tr><td>Minimum units</td><td data-l="Detail">2</td></tr>
-<tr><td>Peak cadence</td><td data-l="Detail">Two cuts a year, matching your current program</td></tr>
-<tr><td>Time for each cut</td><td data-l="Detail">Approx. 67 days with two units, within your current 14 to 16 week window</td></tr>
+<tr><td>Peak cadence</td><td data-l="Detail">Two passes a year, matching your current program</td></tr>
+<tr><td>Time for each pass</td><td data-l="Detail">Approx. 67 days with two units, within your current 14 to 16 week window</td></tr>
 <tr><td>Scheduling</td><td data-l="Detail">Cutting and inspection run as separate passes</td></tr>
-<tr><td>Area covered</td><td data-l="Detail">Under-array strips; your mowers keep the open ground and asset protection zones</td></tr>
-<tr><td>Indicative price</td><td data-l="Detail"><b>$120,000 a year</b> for two cuts, AUD excl. GST, plus mobilisation. To be confirmed after a site trial.</td></tr></tbody></table>
+<tr><td>Area covered</td><td data-l="Detail">Under-array strips; your mowers keep the open ground and perimeter. Under consent condition 23, the solar array area, including these strips, is managed as an Asset Protection Zone</td></tr>
+<tr><td>Indicative price</td><td data-l="Detail"><b>$120,000 a year</b> for two passes, AUD excl. GST, plus mobilisation. To be confirmed after a site trial.</td></tr></tbody></table>
 <h3>What it helps with</h3>
 <table><thead><tr><th scope="col">Item</th><th scope="col">At Darlington Point</th></tr></thead><tbody>
-<tr><td>Fire risk</td><td data-l="Detail">Less grass and weed fuel under the modules, close to cables and connectors</td></tr>
+<tr><td>Reduce fire risk</td><td data-l="Detail">Less grass and weed fuel under the modules, close to cables and connectors</td></tr>
 <tr><td>Government compliance</td><td data-l="Detail">Supports consent SSD 8392, condition 23 (Asset Protection Zone)</td></tr>
 <tr><td>Insurance compliance</td><td data-l="Detail">Planned to your policy's vegetation conditions (please share)</td></tr></tbody></table>
 <p style="margin-top:12px">Unit numbers and timing are planning estimates, assuming two runs along each row and operation seven days a week. Vegetation management is priced separately from the inspection, resident units and three-year term, and needs no decision now.</p></div></section>
 
 <section id="next"><div class="w"><div class="lab">06</div><h2>What happens next</h2>
-<p>To start, confirm the full site inspection by 20 January 2027. Four steps take us from this draft to agreed dates.</p>
+<p>Four steps take us from this draft to agreed dates.</p>
 <table><thead><tr><th scope="col">When</th><th scope="col">Action</th></tr></thead><tbody>
 <tr><td>Christmas break</td><td data-l="Action">Review this document and send comments</td></tr>
 <tr><td>Early January</td><td data-l="Action">Meet to agree scope, and confirm power at the four dock skids; time <span class="tbc">to be confirmed</span></td></tr>
@@ -352,7 +349,7 @@ ol.steps b{display:block;font-size:16px;color:#2F4A2B} ol.steps em{font-style:no
 <div class="cta" id="choice"><h3>Your selection</h3>
 <p class="chosen big" aria-live="polite">No option selected yet.</p>
 <p><a href="#price">Choose or change your option</a></p>
-<p>To hold these prices, confirm by 20 January 2027. Contact Phillip Wagstaff at <a href="mailto:phillip@aptics.energy">phillip@aptics.energy</a>.</p>
+<p>Contact Phillip Wagstaff at <a href="mailto:phillip@aptics.energy">phillip@aptics.energy</a>.</p>
 <button type="button" class="dl" onclick="window.print()">Download PDF</button></div></div></section>
 </main>
 <footer><div class="w"><img src="image-14.png" alt="Aptics"><p>Phillip Wagstaff, Aptics AUS Pty Ltd<br><a href="mailto:phillip@aptics.energy">phillip@aptics.energy</a> · +61 478 877 779 · <a href="https://www.aptics.energy">aptics.energy</a></p><p style="margin-top:16px">Commercial in confidence. Prepared for Edify Energy and Octopus Australia.</p></div></footer>
